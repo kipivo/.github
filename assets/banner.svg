@@ -5,12 +5,12 @@
 
   <defs>
     <radialGradient id="background" cx="88%" cy="22%" r="78%">
-      <stop stop-color="#331D1B"/>
-      <stop offset="1" stop-color="#121214"/>
+      <stop stop-color="#321D14"/>
+      <stop offset="1" stop-color="#171615"/>
     </radialGradient>
     <linearGradient id="trails" x1="752" y1="390" x2="1198" y2="92" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#FF6B4A" stop-opacity="0"/>
-      <stop offset="1" stop-color="#FFB02E" stop-opacity=".48"/>
+      <stop stop-color="#EA580C" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FF7A45" stop-opacity=".55"/>
     </linearGradient>
     <clipPath id="frame">
       <rect width="1280" height="400" rx="24"/>
@@ -24,21 +24,21 @@
       <path d="M 717 382 H 874 Q 911 382 938 355 L 1186 107"/>
       <path d="M 813 424 H 937 Q 974 424 1001 397 L 1224 174"/>
     </g>
-    <circle cx="1085" cy="103" r="5" fill="#FFB02E"/>
-    <circle cx="1186" cy="107" r="3" fill="#FF6B4A"/>
-    <circle cx="1224" cy="174" r="3" fill="#FFB02E"/>
+    <circle cx="1085" cy="103" r="5" fill="#FF7A45"/>
+    <circle cx="1186" cy="107" r="3" fill="#EA580C"/>
+    <circle cx="1224" cy="174" r="3" fill="#FF7A45"/>
   </g>
 
   <g transform="translate(96 120) scale(1.6)">
-    <rect width="100" height="100" rx="22" fill="#121214" stroke="#393235"/>
-    <path d="M 24 24 L 24 80 M 26 54 L 52 28 M 32 48 L 58 80"
-          fill="none" stroke="#FF6B4A" stroke-width="16"
-          stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="77" cy="19" r="9" fill="#FFB02E"/>
+    <rect width="100" height="100" rx="22.5" fill="#FFFFFF"/>
+    <path d="M 17.46 14.69 L 48.39 42.34 C 47.31 43.61 43.48 47.87 41.91 49.95 C 40.34 52.04 40.74 49.78 38.95 54.84 C 37.17 59.90 32.50 76.07 31.21 80.32 L 20.86 84.42 L 32.24 48.58 C 30.47 47.01 23.93 41.40 21.66 39.15 C 19.39 36.90 19.29 36.44 18.59 35.05 C 17.89 33.67 17.65 34.24 17.46 30.84 C 17.27 27.45 17.46 17.38 17.46 14.69 Z" fill="#232220"/>
+    <path d="M 84.53 20.51 L 67.59 30.86 L 61.90 40.64 L 55.41 40.64 L 64.17 29.73 L 48.21 35.92 L 45.93 34.18 C 47.07 33.74 49.55 29.25 50.86 27.68 C 52.17 26.11 52.59 26.20 54.16 25.52 C 55.73 24.84 59.28 23.90 60.31 23.58 C 61.58 23.85 63.89 25.69 67.93 25.18 C 71.96 24.66 81.77 21.29 84.53 20.51 Z" fill="#232220"/>
+    <path d="M 55.19 40.64 L 61.79 40.64 C 61.63 42.01 61.33 46.26 60.87 48.26 C 60.42 50.27 59.99 51.30 59.06 52.81 C 58.13 54.33 58.55 54.70 55.31 57.36 C 52.07 60.02 42.22 66.84 39.60 68.74 C 40.32 66.40 42.82 57.66 43.93 54.74 C 45.02 51.82 44.33 53.57 46.21 51.22 C 48.09 48.87 53.70 42.40 55.19 40.64 Z" fill="#EA580C"/>
+    <path d="M 59.20 60.51 L 78.64 84.92 L 61.70 84.92 L 48.39 68.81 L 59.20 60.51 Z" fill="#EA580C"/>
   </g>
 
-  <g font-family="Inter, system-ui, sans-serif">
-    <text x="304" y="202" fill="#FFFFFF" font-size="84" font-weight="700">Kipivo</text>
-    <text x="308" y="256" fill="#E0CDCB" font-size="34">From spark to done.</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, system-ui, sans-serif">
+    <text x="304" y="202" fill="#F7F5F2" font-size="84" font-weight="700" letter-spacing="-0.03em">Kipivo</text>
+    <text x="308" y="256" fill="#AAA7A3" font-size="34">From spark to done.</text>
   </g>
 </svg>
