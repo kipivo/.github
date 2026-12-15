@@ -1,0 +1,20 @@
+assets/README.md
+  h_2f444dd408c3f2 5,15
+assets/banner.svg
+  h_2f444dd408c3f2 8-9,12-13,27-29,33-37,40-42
+assets/icon.svg
+  h_2f444dd408c3f2 1-6
+assets/logo.svg
+  h_2f444dd408c3f2 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "963fcca4b19e759c636a768a150ed42a37023c6b",
+  "prompts": {},
+  "humans": {
+    "h_2f444dd408c3f2": {
+      "author": "heixing <heixing@xiaohongshu.com>"
+    }
+  }
+}
